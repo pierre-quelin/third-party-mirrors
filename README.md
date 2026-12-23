@@ -7,7 +7,7 @@ Archives are published exclusively as **GitHub Release assets** (never committed
 
 | Tag | Archive | License | Checksum |
 | :--- | :--- | :--- | :--- |
-| `boost-1.93.0-slim` | `boost-1.93.0-slim.zip` | `BSL-1.0` | `checksums/boost-1.93.0-slim.zip.sha256` |
+| `boost-1.93.0-slim.2` | `boost-1.93.0-slim.2.zip` | `BSL-1.0` | `checksums/boost-1.93.0-slim.2.zip.sha256` |
 
 Direct download URL:
-`https://github.com/pierre-quelin/third-party-mirrors/releases/download/boost-1.93.0-slim/boost-1.93.0-slim.zip`
+`https://github.com/pierre-quelin/third-party-mirrors/releases/download/boost-1.93.0-slim.2/boost-1.93.0-slim.2.zip`
