@@ -10,4 +10,4 @@ Archives are published exclusively as **GitHub Release assets** (never committed
 | `boost-1.93.0-slim` | `boost-1.93.0-slim.zip` | `BSL-1.0` | `checksums/boost-1.93.0-slim.zip.sha256` |
 
 Direct download URL:
-`https://github.com`
+`https://github.com/pierre-quelin/third-party-mirrors/releases/download/boost-1.93.0-slim/boost-1.93.0-slim.zip`
